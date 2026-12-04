@@ -2,7 +2,7 @@
 #'
 #' @returns A tibble.
 #' @examples
-#' try(xc_meet_results())
+#' xc_meet_results()
 #' @export
 
 xc_meet_results <- function(){

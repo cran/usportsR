@@ -28,5 +28,5 @@ swimming_athlete_rankings()
 Get U SPORTS swimming athletes rankings
 }
 \examples{
-try(swimming_athlete_rankings())
+swimming_athlete_rankings()
 }

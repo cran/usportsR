@@ -27,5 +27,5 @@ hockey_pbp(gender, year = c())
 Get U SPORTS hockey pbp
 }
 \examples{
-\donttest{try(hockey_pbp("m",2018))}
+hockey_pbp("m",2018)
 }

@@ -4,8 +4,8 @@
 #' @param weight weight class
 #' @returns A tibble.
 #' @examples
-#' try(wrestling_athlete_rankings("m",90))
-#' try(wrestling_athlete_rankings("w",54))
+#' wrestling_athlete_rankings("m",90)
+#' wrestling_athlete_rankings("w",54)
 #' @export
 
 wrestling_athlete_rankings <- function(gender,weight){

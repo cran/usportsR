@@ -19,7 +19,7 @@
 #' |season        | chr  |
 #'
 #' @examples
-#' \donttest{try(field_hockey_schedule())}
+#' field_hockey_schedule()
 #' @export
 
 field_hockey_schedule <- function() {

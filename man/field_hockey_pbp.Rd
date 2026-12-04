@@ -24,5 +24,5 @@ field_hockey_pbp(year = c())
 Get U SPORTS field hockey pbp
 }
 \examples{
-\donttest{try(field_hockey_pbp(2018))}
+field_hockey_pbp(2018)
 }

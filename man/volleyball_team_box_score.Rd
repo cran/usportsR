@@ -31,5 +31,5 @@ volleyball_team_box_score(gender, year = c())
 Get U SPORTS volleyball team box scores
 }
 \examples{
-try(volleyball_team_box_score("m",2018))
+volleyball_team_box_score("m",2018)
 }

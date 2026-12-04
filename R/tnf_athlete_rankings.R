@@ -2,7 +2,7 @@
 #'
 #' @returns A tibble.
 #' @examples
-#' try(tnf_athlete_rankings())
+#' tnf_athlete_rankings()
 #' @export
 
 tnf_athlete_rankings <- function(){

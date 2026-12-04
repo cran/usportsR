@@ -13,7 +13,7 @@
 #' |season_type   | chr  |
 #'
 #' @examples
-#' \donttest{try(field_hockey_pbp(2018))}
+#' field_hockey_pbp(2018)
 #' @export
 
 field_hockey_pbp <- function(year = c()) {

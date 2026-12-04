@@ -2,7 +2,7 @@
 #'
 #' @returns A tibble.
 #' @examples
-#' try(tnf_universities())
+#' tnf_universities()
 #' @export
 
 tnf_universities <- function(){

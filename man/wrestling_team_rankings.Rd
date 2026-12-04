@@ -16,6 +16,6 @@ A tibble.
 Get U SPORTS wrestling team rankings
 }
 \examples{
-try(wrestling_team_rankings("m"))
-try(wrestling_team_rankings("w"))
+wrestling_team_rankings("m")
+wrestling_team_rankings("w")
 }

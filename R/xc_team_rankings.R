@@ -2,7 +2,7 @@
 #'
 #' @returns A tibble.
 #' @examples
-#' try(xc_team_rankings())
+#' xc_team_rankings()
 #' @export
 
 xc_team_rankings <- function(){

@@ -2,7 +2,7 @@
 #'
 #' @returns A tibble.
 #' @examples
-#' try(tnf_rosters())
+#' tnf_rosters()
 #' @export
 
 tnf_rosters <- function(){

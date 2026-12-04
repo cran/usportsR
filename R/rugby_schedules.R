@@ -3,8 +3,8 @@
 #' @param gender Gender of athletes "m" or "w"
 #' @returns A tibble.
 #' @examples
-#' try(rugby_schedule("m"))
-#' try(rugby_schedule("w"))
+#' rugby_schedule("m")
+#' rugby_schedule("w")
 #' @export
 
 rugby_schedule <- function(gender) {

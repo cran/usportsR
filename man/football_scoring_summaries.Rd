@@ -28,5 +28,5 @@ football_scoring_summaries(year = c())
 Get U SPORTS football scoring summaries
 }
 \examples{
-try(football_scoring_summaries(2018))
+football_scoring_summaries(2018)
 }

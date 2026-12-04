@@ -38,5 +38,5 @@ football_returns(year = c())
 Get U SPORTS football returns stats
 }
 \examples{
-try(football_returns(2018))
+football_returns(2018)
 }

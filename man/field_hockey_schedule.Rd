@@ -29,5 +29,5 @@ field_hockey_schedule()
 Get U SPORTS field hockey schedule
 }
 \examples{
-\donttest{try(field_hockey_schedule())}
+field_hockey_schedule()
 }

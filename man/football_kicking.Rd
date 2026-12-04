@@ -41,5 +41,5 @@ football_kicking(year = c())
 Get U SPORTS football kicking stats
 }
 \examples{
-try(football_kicking(2018))
+football_kicking(2018)
 }

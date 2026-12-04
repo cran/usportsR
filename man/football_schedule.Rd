@@ -25,5 +25,5 @@ football_schedule()
 Get USPORTS football schedule
 }
 \examples{
-\donttest{try(football_schedule())}
+football_schedule()
 }

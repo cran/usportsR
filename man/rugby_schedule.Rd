@@ -16,6 +16,6 @@ A tibble.
 Get U SPORTS rugby schedule
 }
 \examples{
-try(rugby_schedule("m"))
-try(rugby_schedule("w"))
+rugby_schedule("m")
+rugby_schedule("w")
 }

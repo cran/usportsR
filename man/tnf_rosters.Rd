@@ -13,5 +13,5 @@ A tibble.
 Get U SPORTS track and field rosters
 }
 \examples{
-try(tnf_rosters())
+tnf_rosters()
 }

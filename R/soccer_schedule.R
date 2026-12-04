@@ -16,7 +16,7 @@
 #' |game_url     | chr       |
 #'
 #' @examples
-#' \donttest{try(soccer_schedule("m"))}
+#' soccer_schedule("m")
 #' @export
 
 soccer_schedule <- function(gender) {

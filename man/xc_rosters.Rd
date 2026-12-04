@@ -13,5 +13,5 @@ A tibble.
 Get U SPORTS XC Rosters
 }
 \examples{
-try(xc_rosters())
+xc_rosters()
 }

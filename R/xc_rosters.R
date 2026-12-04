@@ -2,7 +2,7 @@
 #'
 #' @returns A tibble.
 #' @examples
-#' try(xc_rosters())
+#' xc_rosters()
 #' @export
 
 xc_rosters <- function(){

@@ -37,5 +37,5 @@ soccer_player_box_score(gender, year = c())
 Get U SPORTS soccer player box score data
 }
 \examples{
-try(soccer_player_box_score("m",2018))
+soccer_player_box_score("m",2018)
 }

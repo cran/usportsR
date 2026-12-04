@@ -13,5 +13,5 @@ A tibble.
 Get U SPORTS track and field meet results
 }
 \examples{
-try(tnf_meet_results())
+tnf_meet_results()
 }

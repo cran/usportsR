@@ -13,5 +13,5 @@ A tibble.
 Get U SPORTS track and field universities
 }
 \examples{
-try(tnf_universities())
+tnf_universities()
 }

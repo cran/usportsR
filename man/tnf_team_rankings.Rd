@@ -13,5 +13,5 @@ A tibble.
 Get U SPORTS track and field team rankings
 }
 \examples{
-try(tnf_team_rankings())
+tnf_team_rankings()
 }

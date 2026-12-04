@@ -28,5 +28,5 @@ basketball_schedule(gender)
 Get U SPORTS basketball schedule
 }
 \examples{
-\donttest{try(basketball_schedule("m"))}
+basketball_schedule("m")
 }

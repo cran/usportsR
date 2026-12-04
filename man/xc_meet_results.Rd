@@ -13,5 +13,5 @@ A tibble.
 Get U SPORTS XC meet results
 }
 \examples{
-try(xc_meet_results())
+xc_meet_results()
 }

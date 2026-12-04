@@ -15,7 +15,7 @@
 #' |game_url     | chr       |
 #'
 #' @examples
-#' \donttest{try(football_schedule())}
+#' football_schedule()
 #' @export
 
 football_schedule <- function() {

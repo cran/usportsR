@@ -40,5 +40,5 @@ hockey_team_box_score(gender, year = c())
 Get U SPORTS hockey team box scores
 }
 \examples{
-try(hockey_team_box_score("m",2018))
+hockey_team_box_score("m",2018)
 }

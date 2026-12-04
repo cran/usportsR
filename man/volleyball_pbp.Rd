@@ -28,5 +28,5 @@ volleyball_pbp(gender, year = c())
 Get U SPORTS volleyball play by play data
 }
 \examples{
-\donttest{try(volleyball_pbp("m",2018))}
+volleyball_pbp("m",2018)
 }

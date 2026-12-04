@@ -39,5 +39,5 @@ football_defence(year = c())
 Get U SPORTS football defence stats
 }
 \examples{
-try(football_defence(2018))
+football_defence(2018)
 }

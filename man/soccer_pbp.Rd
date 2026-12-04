@@ -28,5 +28,5 @@ soccer_pbp(gender, year = c())
 Get U SPORTS soccer play by play data
 }
 \examples{
-\donttest{try(soccer_pbp("m",2018))}
+soccer_pbp("m",2018)
 }

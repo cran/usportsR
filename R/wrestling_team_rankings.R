@@ -3,8 +3,8 @@
 #' @param gender Gender of athletes "m" or "w"
 #' @returns A tibble.
 #' @examples
-#' try(wrestling_team_rankings("m"))
-#' try(wrestling_team_rankings("w"))
+#' wrestling_team_rankings("m")
+#' wrestling_team_rankings("w")
 #' @export
 
 wrestling_team_rankings <- function(gender){

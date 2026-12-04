@@ -33,23 +33,40 @@
 #' |season_type      | chr  |
 #'
 #' @examples
-#' try(basketball_player_box_score("m",2018))
+#' basketball_player_box_score("m",2018)
 #' @export
 
 
-basketball_player_box_score <- function(gender,year = c()) {
-  if(length(year) < 1){
-    stop("Argument `year` is missing, with no default. Please select a season")
-  }
-  if (gender == "m"){
+basketball_player_box_score <- function(gender, year = c()) {
+  year <- check_season(year)
+
+  if (gender == "m") {
     seasons <- create_season(year)
-    sapply(seasons, function(season) paste0("https://github.com/uwaggs/usports-data/releases/download/mbkb_player_box/mbkb_player_box_",season, ".csv")) %>%
-      lapply(read_csv) %>% dplyr::bind_rows() %>% tibble::tibble()
-  }else if(gender == "w"){
+
+    sapply(seasons, function(season) {
+      paste0(
+        "https://github.com/uwaggs/usports-data/releases/download/mbkb_player_box/mbkb_player_box_",
+        season, ".csv"
+      )
+    }) %>%
+      lapply(read_csv) %>%
+      dplyr::bind_rows() %>%
+      tibble::tibble()
+
+  } else if (gender == "w") {
     seasons <- create_season(year)
-    sapply(seasons, function(season) paste0("https://github.com/uwaggs/usports-data/releases/download/wbkb_player_box/wbkb_player_box_",season, ".csv")) %>%
-      lapply(read_csv) %>% dplyr::bind_rows() %>% tibble::tibble()
-  }else{
+
+    sapply(seasons, function(season) {
+      paste0(
+        "https://github.com/uwaggs/usports-data/releases/download/wbkb_player_box/wbkb_player_box_",
+        season, ".csv"
+      )
+    }) %>%
+      lapply(read_csv) %>%
+      dplyr::bind_rows() %>%
+      tibble::tibble()
+
+  } else {
     stop("Invalid input: 'gender' must be one of 'm' or 'w'")
   }
 }

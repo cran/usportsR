@@ -36,5 +36,5 @@ field_hockey_team_box_score(year = c())
 Get U SPORTS field hockey team box scores
 }
 \examples{
-try(field_hockey_team_box_score(2018))
+field_hockey_team_box_score(2018)
 }

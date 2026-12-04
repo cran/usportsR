@@ -27,7 +27,7 @@
 #' @export
 
 #' @examples
-#' try(field_hockey_player_box_score(2018))
+#' field_hockey_player_box_score(2018)
 #' @export
 
 field_hockey_player_box_score <- function(year = c()) {

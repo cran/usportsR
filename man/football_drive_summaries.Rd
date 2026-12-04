@@ -31,5 +31,5 @@ football_drive_summaries(year = c())
 Get U SPORTS football drive summaries
 }
 \examples{
-try(football_drive_summaries(2018))
+football_drive_summaries(2018)
 }

@@ -2,7 +2,7 @@
 #'
 #' @returns A tibble.
 #' @examples
-#' try(tnf_meet_results())
+#' tnf_meet_results()
 #' @export
 
 tnf_meet_results <- function(){

@@ -25,7 +25,7 @@
 #' |season_type      | chr  |
 #'
 #' @examples
-#' try(field_hockey_team_box_score(2018))
+#' field_hockey_team_box_score(2018)
 #' @export
 
 field_hockey_team_box_score <- function(year = c()) {

@@ -2,7 +2,7 @@
 #'
 #' @returns A tibble.
 #' @examples
-#' try(xc_universities())
+#' xc_universities()
 #' @export
 
 xc_universities <- function(){
